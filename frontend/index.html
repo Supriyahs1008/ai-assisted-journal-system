@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Journal</title>
+</head>
+
+<body>
+
+<h2>AI Journal Entry</h2>
+
+User ID
+<input id="userId"><br><br>
+
+Ambience
+<select id="ambience">
+<option>forest</option>
+<option>ocean</option>
+<option>mountain</option>
+</select>
+
+<br><br>
+
+<textarea id="text" rows="4" cols="40"></textarea>
+
+<br><br>
+
+<button onclick="save()">Save Entry</button>
+<button onclick="analyze()">Analyze</button>
+
+<h3>Result</h3>
+
+<div id="result"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
